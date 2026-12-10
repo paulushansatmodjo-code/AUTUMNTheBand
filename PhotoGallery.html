@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery | AUTUMN* The Band</title>
+    <meta name="description" content="Photos and videos from AUTUMN* shows, campus events and competitions.">
+    <meta name="theme-color" content="#fdffe2">
+    <meta property="og:title" content="AUTUMN* The Band">
+    <meta property="og:description" content="Photos and videos from AUTUMN* shows, campus events and competitions.">
+    <meta property="og:image" content="assets/cassette.png">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"></button>
+<nav class="navbar" aria-label="Main navigation"><ul class="nav-links" id="nav-links">
+<li><a href="index.html" data-page="home">Home</a></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">About</button><div class="dropdown-content"><a href="BandIntro.html">The Band</a><a href="Members.html">Members</a><a href="PhotoGallery.html">Photo Gallery</a></div></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">Be a Part of Us!</button><div class="dropdown-content"><a href="InteractiveInstruments.html">Interactive Digital Instruments</a><a href="SendMap.html">Anonymous Message</a></div></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">Catch Us!</button><div class="dropdown-content"><a href="NextGig.html">Next Gig / Jam Sesh Countdown</a><a href="RockstarsPlaylist.html">Rockstar’s Playlist</a><a href="CTA.html">CTA</a></div></li>
+<li><a href="Contact.html" data-page="contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="main" class="page-content">
+        <section class="page-hero scroll-reveal">
+            <h1>Photo Gallery</h1>
+            <p class="page-intro">Moments from the stage and the crowd, from campus events to competitions.</p>
+        </section>
+
+        <section class="scroll-reveal">
+            <h2 class="section-title">Pictures</h2>
+            <div class="carousel carousel--photos" data-carousel data-start="0" id="gallery-carousel" aria-label="Event photos" role="group">
+                <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous">&#8249;</button>
+                <div class="carousel-viewport"><div class="carousel-track">
+                    <button class="carousel-item" type="button" data-event="TEDx"><img class="carousel-photo" src="assets/video/tedx-performance.jpg" alt="The band on stage at TEDx Sampoerna University: a bassist, the vocalist, a drummer and a guitarist." width="1280" height="720" draggable="false"><h3>TEDx</h3></button>
+                    <button class="carousel-item" type="button" data-event="HSBC"><div class="image-placeholder" role="img" aria-label="Placeholder photo">Photo</div><h3>HSBC</h3></button>
+                    <button class="carousel-item" type="button" data-event="SUO"><div class="image-placeholder" role="img" aria-label="Placeholder photo">Photo</div><h3>SUO</h3></button>
+                    <button class="carousel-item" type="button" data-event="GBK BI Competition"><div class="image-placeholder" role="img" aria-label="Placeholder photo">Photo</div><h3>GBK BI Competition</h3></button>
+                    <button class="carousel-item" type="button" data-event="Other campus events"><img class="carousel-photo" src="assets/photos/hsef-stage.jpg" alt="The band performing at HSEF 2025." width="1600" height="1066" draggable="false"><h3>Other campus events</h3></button>
+                </div></div>
+                <button class="carousel-arrow carousel-next" type="button" aria-label="Next">&#8250;</button>
+            </div>
+            <p class="gallery-caption" id="gallery-caption" aria-live="polite">TEDx: performance video below</p>
+        </section>
+
+        <section class="scroll-reveal">
+            <h2 class="section-title">More moments</h2>
+            <div class="photo-grid">
+                <figure><picture><source srcset="assets/photos/hsef-vocalist.webp" type="image/webp"><img src="assets/photos/hsef-vocalist.jpg" alt="The vocalist seated on a stool, singing into a microphone on stage at HSEF 2025." width="1066" height="1600" loading="lazy" decoding="async"></picture><figcaption>HSEF 2025</figcaption></figure>
+                <figure><picture><source srcset="assets/photos/group-rehearsal-1.webp" type="image/webp"><img src="assets/photos/group-rehearsal-1.jpg" alt="The band posing together in a rehearsal room." width="960" height="1280" loading="lazy" decoding="async"></picture><figcaption>Band portrait</figcaption></figure>
+                <figure><picture><source srcset="assets/photos/halloween-vocalist.webp" type="image/webp"><img src="assets/photos/halloween-vocalist.jpg" alt="The vocalist singing at a Halloween event under pink light." width="1204" height="1600" loading="lazy" decoding="async"></picture><figcaption>Halloween night</figcaption></figure>
+                <figure><picture><source srcset="assets/photos/band-dinner.webp" type="image/webp"><img src="assets/photos/band-dinner.jpg" alt="Six friends from the band in white shirts and ties, smiling at the camera in front of a buffet." width="1600" height="1200" loading="lazy" decoding="async"></picture><figcaption>Off stage</figcaption></figure>
+                <figure><picture><source srcset="assets/photos/group-warm-1.webp" type="image/webp"><img src="assets/photos/group-warm-1.jpg" alt="The band posing together in warm orange light." width="914" height="1280" loading="lazy" decoding="async"></picture><figcaption>Band portrait</figcaption></figure>
+                <figure><picture><source srcset="assets/photos/hsef-crowd.webp" type="image/webp"><img src="assets/photos/hsef-crowd.jpg" alt="Students dancing and singing along as the band plays." width="1600" height="1066" loading="lazy" decoding="async"></picture><figcaption>HSEF 2025</figcaption></figure>
+                <figure><picture><source srcset="assets/photos/group-rehearsal-2.webp" type="image/webp"><img src="assets/photos/group-rehearsal-2.jpg" alt="The band posing together, with the guitarist flashing a rock sign." width="960" height="1280" loading="lazy" decoding="async"></picture><figcaption>Band portrait</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="scroll-reveal">
+            <h2 class="section-title">Videos</h2>
+            <div class="yt-feature"><figure class="yt-card yt-wide"><a class="yt" href="https://youtu.be/02Kh4mpcFxo" data-yt="02Kh4mpcFxo" data-title="TEDx Sampoerna University: live performance" target="_blank" rel="noopener" aria-label="Play video: TEDx Sampoerna University: live performance"><img src="assets/video/tedx-performance.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="yt-play"><svg viewBox="0 0 24 24" width="38%" height="38%" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span></a><figcaption><span>TEDx Sampoerna University: live performance</span><a href="https://youtu.be/02Kh4mpcFxo" target="_blank" rel="noopener">YouTube ↗</a></figcaption></figure></div>
+            <div class="yt-row">
+                <figure class="yt-card yt-wide"><a class="yt" href="https://youtu.be/zVgAsHvWTuI" data-yt="zVgAsHvWTuI" data-title="Coldplay jam sesh" target="_blank" rel="noopener" aria-label="Play video: Coldplay jam sesh"><img src="https://i.ytimg.com/vi/zVgAsHvWTuI/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="yt-play"><svg viewBox="0 0 24 24" width="38%" height="38%" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span></a><figcaption><span>Coldplay jam sesh</span><a href="https://youtu.be/zVgAsHvWTuI" target="_blank" rel="noopener">YouTube ↗</a></figcaption></figure>
+                <figure class="yt-card yt-wide"><a class="yt" href="https://youtu.be/KNkAg7i6BwY" data-yt="KNkAg7i6BwY" data-title="Practice clip 2" target="_blank" rel="noopener" aria-label="Play video: Practice clip 2"><img src="https://i.ytimg.com/vi/KNkAg7i6BwY/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="yt-play"><svg viewBox="0 0 24 24" width="38%" height="38%" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span></a><figcaption><span>Practice clip 2</span><a href="https://youtu.be/KNkAg7i6BwY" target="_blank" rel="noopener">YouTube ↗</a></figcaption></figure>
+            </div>
+            <div class="yt-shorts">
+                <figure class="yt-card yt-tall"><a class="yt" href="https://youtube.com/shorts/8Xtb5-b8ay4" data-yt="8Xtb5-b8ay4" data-title="Halloween: A Night at the Circus" target="_blank" rel="noopener" aria-label="Play video: Halloween: A Night at the Circus"><img src="https://i.ytimg.com/vi/8Xtb5-b8ay4/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="yt-play"><svg viewBox="0 0 24 24" width="38%" height="38%" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span></a><figcaption><span>Halloween: A Night at the Circus</span><a href="https://youtube.com/shorts/8Xtb5-b8ay4" target="_blank" rel="noopener">YouTube ↗</a></figcaption></figure>
+                <figure class="yt-card yt-tall"><a class="yt" href="https://youtube.com/shorts/YUIojxan3TY" data-yt="YUIojxan3TY" data-title="HSEF clip 1" target="_blank" rel="noopener" aria-label="Play video: HSEF clip 1"><img src="https://i.ytimg.com/vi/YUIojxan3TY/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="yt-play"><svg viewBox="0 0 24 24" width="38%" height="38%" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span></a><figcaption><span>HSEF clip 1</span><a href="https://youtube.com/shorts/YUIojxan3TY" target="_blank" rel="noopener">YouTube ↗</a></figcaption></figure>
+                <figure class="yt-card yt-tall"><a class="yt" href="https://youtube.com/shorts/4yUHblQlIKs" data-yt="4yUHblQlIKs" data-title="HSEF clip 2" target="_blank" rel="noopener" aria-label="Play video: HSEF clip 2"><img src="https://i.ytimg.com/vi/4yUHblQlIKs/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="yt-play"><svg viewBox="0 0 24 24" width="38%" height="38%" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span></a><figcaption><span>HSEF clip 2</span><a href="https://youtube.com/shorts/4yUHblQlIKs" target="_blank" rel="noopener">YouTube ↗</a></figcaption></figure>
+                <figure class="yt-card yt-tall"><a class="yt" href="https://youtube.com/shorts/zB7vmCvhfDc" data-yt="zB7vmCvhfDc" data-title="Practice clip 1" target="_blank" rel="noopener" aria-label="Play video: Practice clip 1"><img src="https://i.ytimg.com/vi/zB7vmCvhfDc/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="yt-play"><svg viewBox="0 0 24 24" width="38%" height="38%" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></span></a><figcaption><span>Practice clip 1</span><a href="https://youtube.com/shorts/zB7vmCvhfDc" target="_blank" rel="noopener">YouTube ↗</a></figcaption></figure>
+            </div>
+        </section>
+
+        <section class="page-cta scroll-reveal">
+            <h2>Want to be part of the <img class="title-logo logo-boil" src="logo-navy.png" data-frames="logo-frames-navy" alt="AUTUMN*" width="1680" height="379"> story?</h2>
+            <p>Jam with us, send a message to a rockstar, or catch the next show.</p>
+            <a class="cta-link" href="CTA.html">See How to Join In ↗</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+<div class="footer-top">
+<img class="footer-logo logo-boil" src="logo.png" data-frames="logo-frames" alt="Autumn" width="1680" height="379" loading="lazy">
+<div class="footer-grid">
+<div><h4>The band</h4><a href="index.html">Home</a><a href="BandIntro.html">Meet the band</a><a href="Members.html">Members</a><a href="PhotoGallery.html">Photo gallery</a><a href="Founder.html">How it started</a></div>
+<div><h4>Play along</h4><a href="InteractiveInstruments.html">Try our music</a><a href="SendMap.html">Send a message</a><a href="RockstarsPlaylist.html">Rockstar’s playlist</a></div>
+<div><h4>Live</h4><a href="NextGig.html">Next gig</a><a href="Adress.html">Live shows</a><a href="CTA.html">Get involved</a><a href="More.html">What’s next</a></div>
+<div><h4>Say hello</h4><a href="Contact.html">Contact</a><a href="Company.html">Our sound</a></div>
+</div>
+</div>
+<div class="footer-base"><span>Independent music. Unforgettable memories.</span><span>© 2026 AUTUMN*</span></div>
+</footer>
+<script src="navigation.js"></script>
+    <script src="site.js" defer></script>
+    <script src="logo-boil.js"></script>
+    <script src="carousel.js"></script>
+    <script src="youtube.js" defer></script>
+    <script>
+        document.getElementById('gallery-carousel').addEventListener('carousel-move', cap);
+        document.getElementById('gallery-carousel').addEventListener('carousel-pick', cap);
+        var notes = { 'TEDx': 'TEDx: performance video below', 'Other campus events': 'Other campus events: HSEF 2025, Halloween night and more below' };
+        function cap(e) { var ev = e.detail.item.dataset.event; document.getElementById('gallery-caption').textContent = notes[ev] || (ev + ': photos coming soon'); }
+    </script>
+</body>
+</html>

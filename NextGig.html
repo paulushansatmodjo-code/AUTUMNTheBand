@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Gig / Jam Sesh Countdown | AUTUMN* The Band</title>
+    <meta name="description" content="Count down to the next AUTUMN* gig or jam session and see the band schedule.">
+    <meta name="theme-color" content="#fdffe2">
+    <meta property="og:title" content="AUTUMN* The Band">
+    <meta property="og:description" content="Count down to the next AUTUMN* gig or jam session and see the band schedule.">
+    <meta property="og:image" content="assets/cassette.png">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"></button>
+<nav class="navbar" aria-label="Main navigation"><ul class="nav-links" id="nav-links">
+<li><a href="index.html" data-page="home">Home</a></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">About</button><div class="dropdown-content"><a href="BandIntro.html">The Band</a><a href="Members.html">Members</a><a href="PhotoGallery.html">Photo Gallery</a></div></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">Be a Part of Us!</button><div class="dropdown-content"><a href="InteractiveInstruments.html">Interactive Digital Instruments</a><a href="SendMap.html">Anonymous Message</a></div></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">Catch Us!</button><div class="dropdown-content"><a href="NextGig.html">Next Gig / Jam Sesh Countdown</a><a href="RockstarsPlaylist.html">Rockstar’s Playlist</a><a href="CTA.html">CTA</a></div></li>
+<li><a href="Contact.html" data-page="contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="main" class="page-content">
+        <section class="page-hero scroll-reveal">
+            <h1>Next Gig</h1>
+            <p class="page-intro">Count down to the next show or jam session, and see where we are playing after that.</p>
+        </section>
+
+        <section class="scroll-reveal">
+            <div class="countdown-card">
+                <h2 id="gig-title">Next gig / jam sesh</h2>
+                <p id="gig-sub">Venue and time to be announced</p>
+                <div class="countdown" id="countdown" data-target="2026-12-19T19:00:00" role="timer" aria-label="Time until the next gig">
+                    <div><strong id="cd-d">--</strong><span>Days</span></div>
+                    <div><strong id="cd-h">--</strong><span>Hours</span></div>
+                    <div><strong id="cd-m">--</strong><span>Minutes</span></div>
+                    <div><strong id="cd-s">--</strong><span>Seconds</span></div>
+                </div>
+                <!-- TODO: Placeholder date. Change data-target on the countdown in NextGig.html (format 2026-12-19T19:00:00). -->
+            </div>
+        </section>
+
+        <section class="scroll-reveal">
+            <h2 class="section-title">Band schedule</h2>
+            <ul class="schedule"><li><span class="when">Date TBA</span><span class="what">Gig or jam session</span><span class="where">Venue TBA</span></li><li><span class="when">Date TBA</span><span class="what">Gig or jam session</span><span class="where">Venue TBA</span></li><li><span class="when">Date TBA</span><span class="what">Gig or jam session</span><span class="where">Venue TBA</span></li></ul>
+            <!-- TODO: Schedule entries are placeholders until dates are confirmed. -->
+        </section>
+
+        <section class="page-cta scroll-reveal">
+            <h2>Catch us live.</h2>
+            <p>Jam with us, send a message to a rockstar, or catch the next show.</p>
+            <a class="cta-link" href="CTA.html">See How to Join In ↗</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+<div class="footer-top">
+<img class="footer-logo logo-boil" src="logo.png" data-frames="logo-frames" alt="Autumn" width="1680" height="379" loading="lazy">
+<div class="footer-grid">
+<div><h4>The band</h4><a href="index.html">Home</a><a href="BandIntro.html">Meet the band</a><a href="Members.html">Members</a><a href="PhotoGallery.html">Photo gallery</a><a href="Founder.html">How it started</a></div>
+<div><h4>Play along</h4><a href="InteractiveInstruments.html">Try our music</a><a href="SendMap.html">Send a message</a><a href="RockstarsPlaylist.html">Rockstar’s playlist</a></div>
+<div><h4>Live</h4><a href="NextGig.html">Next gig</a><a href="Adress.html">Live shows</a><a href="CTA.html">Get involved</a><a href="More.html">What’s next</a></div>
+<div><h4>Say hello</h4><a href="Contact.html">Contact</a><a href="Company.html">Our sound</a></div>
+</div>
+</div>
+<div class="footer-base"><span>Independent music. Unforgettable memories.</span><span>© 2026 AUTUMN*</span></div>
+</footer>
+<script src="navigation.js"></script>
+    <script src="site.js" defer></script>
+    <script src="logo-boil.js"></script>
+    <script>
+        (function () {
+            var box = document.getElementById('countdown'), t = new Date(box.dataset.target).getTime();
+            var ids = ['d', 'h', 'm', 's'].map(function (k) { return document.getElementById('cd-' + k); });
+            function set(a) { a.forEach(function (v, i) { ids[i].textContent = String(v).padStart(2, '0'); }); }
+            function tick() {
+                if (isNaN(t)) { document.getElementById('gig-sub').textContent = 'Date to be announced'; return; }
+                var ms = t - Date.now();
+                if (ms <= 0) { set([0, 0, 0, 0]); document.getElementById('gig-sub').textContent = 'It is showtime!'; return; }
+                var s = Math.floor(ms / 1000);
+                set([Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60]);
+                setTimeout(tick, 1000);
+            }
+            tick();
+        })();
+    </script>
+</body>
+</html>

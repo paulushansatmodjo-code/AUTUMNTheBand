@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Digital Instruments | AUTUMN* The Band</title>
+    <meta name="description" content="Play a keyboard, guitar or drum kit right in your browser, with AUTUMN*.">
+    <meta name="theme-color" content="#fdffe2">
+    <meta property="og:title" content="AUTUMN* The Band">
+    <meta property="og:description" content="Play a keyboard, guitar or drum kit right in your browser, with AUTUMN*.">
+    <meta property="og:image" content="assets/cassette.png">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"></button>
+<nav class="navbar" aria-label="Main navigation"><ul class="nav-links" id="nav-links">
+<li><a href="index.html" data-page="home">Home</a></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">About</button><div class="dropdown-content"><a href="BandIntro.html">The Band</a><a href="Members.html">Members</a><a href="PhotoGallery.html">Photo Gallery</a></div></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">Be a Part of Us!</button><div class="dropdown-content"><a href="InteractiveInstruments.html">Interactive Digital Instruments</a><a href="SendMap.html">Anonymous Message</a></div></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">Catch Us!</button><div class="dropdown-content"><a href="NextGig.html">Next Gig / Jam Sesh Countdown</a><a href="RockstarsPlaylist.html">Rockstar’s Playlist</a><a href="CTA.html">CTA</a></div></li>
+<li><a href="Contact.html" data-page="contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="main" class="page-content">
+        <section class="page-hero scroll-reveal">
+            <h1>Try Our Music</h1>
+            <p class="page-intro">Pick an instrument and play. Everything runs in your browser, so turn your volume up.</p>
+        </section>
+
+        <section class="scroll-reveal">
+            <h2 class="section-title">Instruments</h2>
+            <div class="carousel carousel--circles" data-carousel data-start="1" id="instrument-carousel" aria-label="Choose an instrument" role="group">
+                <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous">&#8249;</button>
+                <div class="carousel-viewport"><div class="carousel-track">
+                    <button class="carousel-item" type="button" data-instrument="guitar" aria-label="Guitar"><picture><source srcset="assets/instruments/guitar.webp" type="image/webp"><img class="instrument-img" src="assets/instruments/guitar.png" alt="" width="404" height="1100"></picture></button>
+                    <button class="carousel-item" type="button" data-instrument="keyboard" aria-label="Keyboard"><picture><source srcset="assets/instruments/keys.webp" type="image/webp"><img class="instrument-img" src="assets/instruments/keys.png" alt="" width="624" height="216"></picture></button>
+                    <button class="carousel-item" type="button" data-instrument="drums" aria-label="Drums"><picture><source srcset="assets/instruments/drums.webp" type="image/webp"><img class="instrument-img" src="assets/instruments/drums.png" alt="" width="618" height="546"></picture></button>
+                </div></div>
+                <button class="carousel-arrow carousel-next" type="button" aria-label="Next">&#8250;</button>
+            </div>
+            <p class="instrument-hint" id="instrument-hint">Click an instrument to start playing.</p>
+
+            <div class="instrument-panel" id="panel-keyboard" hidden>
+                <h2>Keyboard</h2>
+                <p>Click a key to play a note, or use A S D F G H J K and W E T Y U on your keyboard.</p>
+                <div id="keyboard-ui"></div>
+            </div>
+            <div class="instrument-panel" id="panel-guitar" hidden>
+                <h2>Guitar</h2>
+                <p>Click a string to pluck it, or press 1 to 6. Choose a chord, then strum with the button or the space bar.</p>
+                <div id="guitar-ui"></div>
+            </div>
+            <div class="instrument-panel" id="panel-drums" hidden>
+                <h2>Drums</h2>
+                <p>Tap a pad, or use Z X C V B N on your keyboard.</p>
+                <div id="drums-ui"></div>
+            </div>
+        </section>
+
+        <section class="page-cta scroll-reveal">
+            <h2>Want to be part of the <img class="title-logo logo-boil" src="logo-navy.png" data-frames="logo-frames-navy" alt="AUTUMN*" width="1680" height="379"> story?</h2>
+            <p>Jam with us, send a message to a rockstar, or catch the next show.</p>
+            <a class="cta-link" href="CTA.html">See How to Join In ↗</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+<div class="footer-top">
+<img class="footer-logo logo-boil" src="logo.png" data-frames="logo-frames" alt="Autumn" width="1680" height="379" loading="lazy">
+<div class="footer-grid">
+<div><h4>The band</h4><a href="index.html">Home</a><a href="BandIntro.html">Meet the band</a><a href="Members.html">Members</a><a href="PhotoGallery.html">Photo gallery</a><a href="Founder.html">How it started</a></div>
+<div><h4>Play along</h4><a href="InteractiveInstruments.html">Try our music</a><a href="SendMap.html">Send a message</a><a href="RockstarsPlaylist.html">Rockstar’s playlist</a></div>
+<div><h4>Live</h4><a href="NextGig.html">Next gig</a><a href="Adress.html">Live shows</a><a href="CTA.html">Get involved</a><a href="More.html">What’s next</a></div>
+<div><h4>Say hello</h4><a href="Contact.html">Contact</a><a href="Company.html">Our sound</a></div>
+</div>
+</div>
+<div class="footer-base"><span>Independent music. Unforgettable memories.</span><span>© 2026 AUTUMN*</span></div>
+</footer>
+<script src="navigation.js"></script>
+    <script src="site.js" defer></script>
+    <script src="logo-boil.js"></script>
+    <script src="carousel.js"></script>
+    <script src="instruments.js"></script>
+</body>
+</html>

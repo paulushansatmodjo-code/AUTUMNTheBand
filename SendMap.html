@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send a Message | AUTUMN* The Band</title>
+    <meta name="description" content="Send an anonymous message to a member of AUTUMN*. No name or email needed.">
+    <meta name="theme-color" content="#fdffe2">
+    <meta property="og:title" content="AUTUMN* The Band">
+    <meta property="og:description" content="Send an anonymous message to a member of AUTUMN*. No name or email needed.">
+    <meta property="og:image" content="assets/cassette.png">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false"></button>
+<nav class="navbar" aria-label="Main navigation"><ul class="nav-links" id="nav-links">
+<li><a href="index.html" data-page="home">Home</a></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">About</button><div class="dropdown-content"><a href="BandIntro.html">The Band</a><a href="Members.html">Members</a><a href="PhotoGallery.html">Photo Gallery</a></div></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">Be a Part of Us!</button><div class="dropdown-content"><a href="InteractiveInstruments.html">Interactive Digital Instruments</a><a href="SendMap.html">Anonymous Message</a></div></li>
+<li class="dropdown"><button type="button" class="dropbutton" aria-expanded="false">Catch Us!</button><div class="dropdown-content"><a href="NextGig.html">Next Gig / Jam Sesh Countdown</a><a href="RockstarsPlaylist.html">Rockstar’s Playlist</a><a href="CTA.html">CTA</a></div></li>
+<li><a href="Contact.html" data-page="contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="main" class="page-content">
+        <section class="page-hero scroll-reveal">
+            <h1>Send a Message</h1>
+            <p class="page-intro">Pick a rockstar and say something. No name or email needed.</p>
+        </section>
+
+        <section class="content-panel rockstar-step scroll-reveal" id="choose-step">
+            <h2>Choose Your Rockstar</h2>
+            <div class="carousel carousel--figures" data-carousel data-start="0" id="rockstar-carousel" aria-label="Choose a band member" role="group">
+                <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous">&#8249;</button>
+                <div class="carousel-viewport"><div class="carousel-track">
+                    <button class="carousel-item" type="button" data-name="Nabil"><span class="rock-photo"><img src="assets/members/nabil.webp" alt="" width="900" height="1082" draggable="false"></span><span class="figure-name">Nabil</span></button>
+                    <button class="carousel-item" type="button" data-name="Nabil"><span class="rock-photo"><img src="assets/members/nabil.webp" alt="" width="900" height="1082" draggable="false"></span><span class="figure-name">Nabil</span></button>
+                    <button class="carousel-item" type="button" data-name="Nabil"><span class="rock-photo"><img src="assets/members/nabil.webp" alt="" width="900" height="1082" draggable="false"></span><span class="figure-name">Nabil</span></button>
+                </div></div>
+                <button class="carousel-arrow carousel-next" type="button" aria-label="Next">&#8250;</button>
+            </div>
+        </section>
+
+        <section class="content-panel rockstar-step scroll-reveal show" id="message-step" hidden>
+            <div class="message-layout">
+                <div>
+                    <h2>Send a message.</h2>
+                    <p>Tell them what a song meant to you, ask a question, or just say hi.</p>
+                    <form class="message-bubble" id="message-form">
+                        <strong id="greeting">Hey!</strong>
+                        <label for="msg" class="sr-only" style="position:absolute;left:-9999px">Your message</label>
+                        <textarea id="msg" maxlength="500" required placeholder="Write your message"></textarea>
+                        <div class="row"><span class="count" id="count">0 / 500</span><button type="submit">Send message</button></div>
+                        <p class="message-status" id="status" role="status"></p>
+                    </form>
+                    <button class="back-link" type="button" id="back">Choose a different rockstar</button>
+                </div>
+                <div class="message-figure"><span class="rock-photo"><img src="assets/members/nabil.webp" alt="Nabil Athira Dzahwan" width="900" height="1082"></span></div>
+            </div>
+        </section>
+
+        <section class="page-cta scroll-reveal">
+            <h2>Want to be part of the <img class="title-logo logo-boil" src="logo-navy.png" data-frames="logo-frames-navy" alt="AUTUMN*" width="1680" height="379"> story?</h2>
+            <p>Jam with us, send a message to a rockstar, or catch the next show.</p>
+            <a class="cta-link" href="CTA.html">See How to Join In ↗</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+<div class="footer-top">
+<img class="footer-logo logo-boil" src="logo.png" data-frames="logo-frames" alt="Autumn" width="1680" height="379" loading="lazy">
+<div class="footer-grid">
+<div><h4>The band</h4><a href="index.html">Home</a><a href="BandIntro.html">Meet the band</a><a href="Members.html">Members</a><a href="PhotoGallery.html">Photo gallery</a><a href="Founder.html">How it started</a></div>
+<div><h4>Play along</h4><a href="InteractiveInstruments.html">Try our music</a><a href="SendMap.html">Send a message</a><a href="RockstarsPlaylist.html">Rockstar’s playlist</a></div>
+<div><h4>Live</h4><a href="NextGig.html">Next gig</a><a href="Adress.html">Live shows</a><a href="CTA.html">Get involved</a><a href="More.html">What’s next</a></div>
+<div><h4>Say hello</h4><a href="Contact.html">Contact</a><a href="Company.html">Our sound</a></div>
+</div>
+</div>
+<div class="footer-base"><span>Independent music. Unforgettable memories.</span><span>© 2026 AUTUMN*</span></div>
+</footer>
+<script src="navigation.js"></script>
+    <script src="site.js" defer></script>
+    <script src="logo-boil.js"></script>
+    <script src="carousel.js"></script>
+    <script>
+        /* Set this to the URL that receives messages (e.g. a form service or your own server).
+           It receives a POST with JSON: { "to": "Nabil", "message": "..." } */
+        var MESSAGE_ENDPOINT = "";
+
+        var choose = document.getElementById('choose-step'), step = document.getElementById('message-step');
+        var form = document.getElementById('message-form'), msg = document.getElementById('msg');
+        var statusEl = document.getElementById('status'), who = '';
+
+        document.getElementById('rockstar-carousel').addEventListener('carousel-pick', function (e) {
+            who = e.detail.item.dataset.name;
+            document.getElementById('greeting').textContent = 'Hey, ' + who + '!';
+            choose.hidden = true; step.hidden = false; statusEl.textContent = ''; msg.focus();
+            step.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        document.getElementById('back').addEventListener('click', function () { step.hidden = true; choose.hidden = false; });
+        msg.addEventListener('input', function () { document.getElementById('count').textContent = msg.value.length + ' / 500'; });
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (!MESSAGE_ENDPOINT) { statusEl.textContent = 'Messages are not open yet. Please check back soon.'; return; }
+            statusEl.textContent = 'Sending...';
+            fetch(MESSAGE_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ to: who, message: msg.value }) })
+                .then(function (r) { if (!r.ok) throw new Error(); statusEl.textContent = 'Sent! Thanks for the message.'; form.reset(); document.getElementById('count').textContent = '0 / 500'; })
+                .catch(function () { statusEl.textContent = 'That did not send. Please try again.'; });
+        });
+    </script>
+</body>
+</html>
